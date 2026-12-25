@@ -1,0 +1,47 @@
+# Beat: what you need to run it
+#
+# Beat is a Node.js project, so the real install list is package.json and package-lock.json,
+# and the install command is `npm ci`. This file is that same information in one readable place.
+# It is generated (npm run requirements); do not edit it by hand.
+
+# ---- What the machine needs ----
+node>=20      # or let start.sh / start.bat download it for you
+npm>=10       # comes with Node.js
+git           # optional: you can download a ZIP instead
+
+# Optional:
+#   a C++ toolchain   only on an unusual platform where SQLite has no prebuilt binary
+#
+# To use the app you need nothing else: any modern browser will do.
+
+# ---- Needed to run the app (npm ci installs these) ----
+@fastify/cookie==11.1.6
+@fastify/helmet==13.2.1
+@fastify/rate-limit==11.3.1
+@fastify/static==11.0.0
+@fontsource-variable/bricolage-grotesque==6.0.0
+@fontsource-variable/hanken-grotesk==6.0.0
+better-sqlite3==12.11.1
+csv-parse==7.0.3
+fastify==5.12.10
+qrcode==1.5.4
+zod==4.6.7
+
+# ---- Needed to build, test and develop ----
+@tanstack/react-query==5.108.9
+@types/better-sqlite3==9.6.0
+@types/node==20.19.43
+@types/qrcode==1.5.6
+@types/react==19.3.4
+@types/react-dom==19.3.0
+@vitejs/plugin-react==6.4.0
+concurrently==9.2.5
+esbuild==0.28.2
+playwright-core==1.66.1
+react==19.3.1
+react-dom==19.3.1
+react-router-dom==7.18.8
+tsx==4.23.16
+typescript==7.1.2
+vite==8.4.6
+vitest==4.1.12

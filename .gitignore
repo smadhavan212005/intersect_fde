@@ -1,0 +1,17 @@
+node_modules/
+dist/
+var/
+coverage/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# a private copy of Node.js, downloaded by start.sh / start.bat when the machine has none
+.node/
