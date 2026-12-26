@@ -175,6 +175,8 @@ These are judgement calls. Each is easy to change, and each is worth confirming 
 7. **Connect invoices and dues,** so “what is owed” is a number the BDM sees before walking in and the manager can check.
 8. **Close the loop with outcomes.** After the next billing import, compare shops visited with a promise kept against shops that were not, because verification tells you a visit happened, and billing tells you whether it mattered.
 9. **Tamil, reminders, and cover for absent BDMs,** then roll out to the other ten.
+10. **Sign in with a user number instead of picking a name.** Today the sign-in screen lists names to anyone who can open it. Give every user (BDM, shop and admin) a unique 5-digit number to sign in with, together with their PIN. Their registered email address can be typed in place of the number. No names are listed. This needs an email field, which the data does not have yet.
+11. **Develop Beat into a mobile app,** building on the phone-first web app.
 
 ---
 
