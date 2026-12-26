@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beat by Madhavan S</title>
+  <meta name="description" content="Beat, a field visit companion for BDMs, and how to run it. Built by Madhavan S.">
+  <style>
+    :root { --bg:#f7f8fa; --card:#fff; --text:#1c2330; --muted:#5b6475; --accent:#2457a6; --on-accent:#fff; --line:#e2e6ee; --code:#eef1f7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#10141b; --card:#181e28; --text:#e8ebf2; --muted:#a2abbd; --accent:#8ab4f8; --on-accent:#0d1b33; --line:#2a3240; --code:#222a37; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width:760px; margin:0 auto; padding:32px 20px 48px; }
+    h1 { margin:0 0 4px; font-size:2rem; line-height:1.2; }
+    h2 { margin:0 0 12px; font-size:1.25rem; }
+    h3 { margin:0 0 4px; font-size:1rem; }
+    p { margin:0 0 12px; }
+    a { color:var(--accent); overflow-wrap:anywhere; }
+    section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px; margin-top:20px; }
+    .muted { color:var(--muted); }
+    .buttons { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .button { display:inline-block; padding:10px 18px; border-radius:8px; border:1px solid var(--accent); text-decoration:none; font-weight:600; }
+    .button.primary { background:var(--accent); color:var(--on-accent); }
+    ol { margin:0; padding-left:22px; }
+    ol > li { margin-bottom:18px; }
+    code { background:var(--code); border-radius:5px; padding:2px 6px; font-family:ui-monospace, Consolas, monospace; font-size:.92em; }
+    ul { margin:0; padding-left:20px; }
+    footer { margin-top:24px; text-align:center; font-size:.9rem; color:var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Madhavan S</h1>
+    <p class="muted">Electronics &amp; Communication Engineering student, software and application development</p>
+    <div class="buttons">
+      <a class="button primary" href="Madhavan_S_Resume.pdf" download="Madhavan_S_Resume.pdf">Download resume</a>
+      <a class="button" href="https://smadhavan.me" target="_blank" rel="noopener">smadhavan.me</a>
+      <a class="button" href="https://github.com/smadhavan212005/intersect_fde" target="_blank" rel="noopener">Project on GitHub</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About me</h2>
+    <p>I am studying B.E. Electronics and Communication Engineering at PSG Institute of Technology and Applied Research, and B.S. Electronics Systems at IIT Madras, both finishing in 2027. I like building software that solves real problems, from web applications and APIs to AI and embedded systems.</p>
+    <ul>
+      <li>Internships at DRDO (CVRDE), Do365 Technologies and FirstDay AI</li>
+      <li>Two IEEE conference publications and two published patent applications</li>
+      <li>First Runner-up, SAP Labs Hackfest ’26</li>
+    </ul>
+    <p style="margin:12px 0 0">
+      <a href="mailto:smadhavan212005@gmail.com">smadhavan212005@gmail.com</a> ·
+      <a href="https://linkedin.com/in/s--madhavan" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/smadhavan212005" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </section>
+
+  <section>
+    <h2>About the project: Beat</h2>
+    <p>Beat is a field companion for Business Development Managers (BDMs) that also tells their manager whether a shop visit really happened. It is built for a distributor with about 800 retail outlets and 12 BDMs in Tamil Nadu. It runs on a phone, works without a signal, and has a manager view.</p>
+    <ul>
+      <li><strong>BDM:</strong> a weekly plan with a reason for every shop, and a five-step visit checklist</li>
+      <li><strong>Shop:</strong> two one-tap questions about the visit</li>
+      <li><strong>Admin:</strong> every visit graded by how sure we are that it happened</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How to run it (Windows)</h2>
+    <ol>
+      <li>
+        <h3>Download the ZIP</h3>
+        Open the <a href="https://github.com/smadhavan212005/intersect_fde" target="_blank" rel="noopener">GitHub repository</a>, then choose <strong>Code → Download ZIP</strong>.
+        Or <a href="https://github.com/smadhavan212005/intersect_fde/archive/refs/heads/main.zip">download it directly</a>.
+      </li>
+      <li>
+        <h3>Unzip it</h3>
+        Right-click the file, choose <strong>Extract All</strong>, then open the extracted <code>intersect_fde-main</code> folder.
+      </li>
+      <li>
+        <h3>Run <code>start.bat</code></h3>
+        Double-click it. The first run takes a minute or two and needs internet. If Node.js is missing, Beat downloads its own copy into the folder. It then starts the app for you.
+      </li>
+      <li>
+        <h3>Use <code>npm start</code> if you prefer a terminal</h3>
+        If you have Node.js 20 or newer, open a terminal in the folder and run <code>npm start</code>. It does the same job as <code>start.bat</code>, so you only need one of the two.
+      </li>
+      <li>
+        <h3>Open the app</h3>
+        It opens at <a href="http://localhost:3000">http://localhost:3000</a>. Choose <strong>BDM</strong>, <strong>Store</strong> or <strong>Admin</strong>. The PIN is <code>0000</code>. Press <strong>Ctrl+C</strong> in the terminal window to stop.
+      </li>
+    </ol>
+    <p class="muted" style="margin:0">On macOS or Linux, run <code>sh start.sh</code> in the folder instead.</p>
+  </section>
+
+  <footer>
+    <a href="https://smadhavan.me" target="_blank" rel="noopener">smadhavan.me</a> ·
+    <a href="https://github.com/smadhavan212005/intersect_fde" target="_blank" rel="noopener">github.com/smadhavan212005/intersect_fde</a>
+  </footer>
+</main>
+</body>
+</html>
